@@ -44,7 +44,7 @@
     <link rel="stylesheet" href="assets/css/remixicon.css">
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/google-reviews.css">
+    <link rel="stylesheet" href="assets/css/reviews.css">
     <link rel="stylesheet" href="assets/css/layout-system.css">
 
     <!-- preload the hero background image (LCP element) -->
@@ -600,281 +600,451 @@
 
 
         <!-- team area starts -->
-        <section aria-labelledby="google-reviews-title" class="google-reviews-section" id="avis"
-            data-reviews-live="true" data-reviews-endpoint="google-business-reviews.php">
-            <div class="container">
+        
+<section class="reviews-shell" id="avis-clients">
+    <div class="container">
 
-                <div class="google-reviews-heading">
-                    <span class="google-reviews-eyebrow">
-                        Avis clients
+        <div class="google-reviews-heading reviews-shell-heading">
+            <span class="google-reviews-eyebrow">Avis clients</span>
+            <h2>Ils nous font confiance</h2>
+            <p class="google-reviews-intro">
+                Découvrez les expériences partagées par nos clients
+                après leur déménagement, transport ou livraison.
+            </p>
+        </div>
+
+        <div class="reviews-tabs" role="tablist" aria-label="Plateforme d'avis">
+            <button
+                class="reviews-tab is-active"
+                id="reviews-tab-google"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-controls="reviews-panel-google"
+                data-reviews-tab="google"
+            >
+                <span>Google</span>
+                <strong>4,9 ★</strong>
+            </button>
+
+            <button
+                class="reviews-tab"
+                id="reviews-tab-allovoisins"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-controls="reviews-panel-allovoisins"
+                data-reviews-tab="allovoisins"
+            >
+                <span>AlloVoisins</span>
+                <strong>4,9 ★</strong>
+            </button>
+        </div>
+
+        <div
+            class="reviews-provider-panel google-reviews-section is-active"
+            id="reviews-panel-google"
+            role="tabpanel"
+            aria-labelledby="reviews-tab-google"
+            data-reviews-provider="google"
+            data-reviews-live="true"
+            data-reviews-endpoint="google-business-reviews.php"
+        >
+            <div class="google-rating-summary">
+                <div class="google-rating-brand">
+                    <span class="google-g google-g-logo">
+                        <img
+                            src="assets/images/logo-go-delivery.png"
+                            alt=""
+                            width="40"
+                            height="40"
+                        >
                     </span>
 
-                    <h2 id="google-reviews-title">
-                        Ils nous font confiance
-                    </h2>
-
-                    <p class="google-reviews-intro">
-                        Découvrez les expériences partagées par nos clients
-                        après leur déménagement, transport ou livraison.
-                    </p>
+                    <div>
+                        <strong>GO Delivery sur Google</strong>
+                        <span>Avis clients vérifiés sur notre fiche Google</span>
+                    </div>
                 </div>
 
+                <div class="google-rating-score">
+                    <strong
+                        class="google-rating-value"
+                        id="google-rating-value"
+                        data-reviews-rating
+                    >
+                        4,9
+                    </strong>
 
-                <!-- =================================================
-             GOOGLE RATING SUMMARY
-             ================================================= -->
+                    <div class="google-rating-details">
+                        <div class="google-stars" aria-label="4,9 étoiles sur 5">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                        </div>
 
-                <div class="google-rating-summary">
+                        <span
+                            class="google-rating-count"
+                            id="google-rating-count"
+                            data-reviews-count
+                        >
+                            63 avis Google
+                        </span>
+                    </div>
+                </div>
 
-                    <div class="google-rating-brand">
+                <a
+                    href="https://www.google.com/maps?cid=12417467632934838348"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="google-reviews-button google-reviews-button-outline"
+                >
+                    Voir la fiche Google
+                    <i class="ri-external-link-line"></i>
+                </a>
+            </div>
 
-                        <span class="google-g google-g-logo">
-                            <img src="assets/images/logo-go-delivery.png" alt="Logo GO Delivery">
+            <div class="google-reviews-carousel-frame">
+                <div
+                    class="google-reviews-grid"
+                    id="google-reviews-list"
+                    data-reviews-track
+                >
+                    <article class="google-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">HW</div>
+                            <div class="google-review-author">
+                                <strong>Henry W</strong>
+                                <span>Avis Google</span>
+                            </div>
+                            <span class="google-review-source" aria-label="Google">G</span>
+                        </div>
+
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+
+                        <p class="google-review-text">
+                            Fantastic service. Last minute long distance booking.
+                            Great service and even helped with bulky items through
+                            windows as wouldn’t fit up stairs! Definitely recommend
+                        </p>
+
+                        <div class="google-review-footer">
+                            <span>octobre 2026</span>
+                            <span>Google</span>
+                        </div>
+                    </article>
+
+                    <article class="google-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">CP</div>
+                            <div class="google-review-author">
+                                <strong>Carla Perez</strong>
+                                <span>Avis Google</span>
+                            </div>
+                            <span class="google-review-source" aria-label="Google">G</span>
+                        </div>
+
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+
+                        <p class="google-review-text">
+                            Équipe au top ! Hyper professionnels, efficaces et rapides.
+                            Le déménagement s’est déroulé parfaitement du début à la fin.
+                            Un grand soulagement grâce à eux.
+                            Je recommande à 100 % les yeux fermés ! 👌
+                        </p>
+
+                        <div class="google-review-footer">
+                            <span>octobre 2026</span>
+                            <span>Google</span>
+                        </div>
+                    </article>
+
+                    <article class="google-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">PR</div>
+                            <div class="google-review-author">
+                                <strong>Pam ROUBAUD</strong>
+                                <span>Avis Google</span>
+                            </div>
+                            <span class="google-review-source" aria-label="Google">G</span>
+                        </div>
+
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+
+                        <p class="google-review-text">
+                            Merci à votre équipe très gentille et efficace.
+                            Notre déménagement s’est fait rapidement,
+                            nous vous en remercions encore.
+                        </p>
+
+                        <div class="google-review-footer">
+                            <span>octobre 2026</span>
+                            <span>Google</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <div class="google-reviews-mobile-hint" data-reviews-dots aria-hidden="true"></div>
+
+            <div class="google-reviews-actions">
+                <button
+                    class="google-reviews-arrow"
+                    type="button"
+                    aria-label="Avis Google précédent"
+                    data-reviews-prev
+                >
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+
+                <a
+                    href="https://www.google.com/maps?cid=12417467632934838348"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="google-reviews-button google-reviews-button-primary"
+                >
+                    Voir tous les avis Google
+                </a>
+
+                <button
+                    class="google-reviews-arrow"
+                    type="button"
+                    aria-label="Avis Google suivant"
+                    data-reviews-next
+                >
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+        </div>
+
+        <div
+            class="reviews-provider-panel google-reviews-section"
+            id="reviews-panel-allovoisins"
+            role="tabpanel"
+            aria-labelledby="reviews-tab-allovoisins"
+            data-reviews-provider="allovoisins"
+            data-reviews-live="true"
+            data-reviews-endpoint="allovoisins-reviews.php"
+            data-profile-url="https://www.allovoisins.com/p/godelivery-1"
+            hidden
+        >
+            <div class="google-rating-summary">
+                <div class="google-rating-brand">
+                    <span class="google-g google-g-logo">
+                        <img
+                            src="assets/images/logo-go-delivery.png"
+                            alt=""
+                            width="40"
+                            height="40"
+                        >
+                    </span>
+
+                    <div>
+                        <strong>GO Delivery sur AlloVoisins</strong>
+                        <span>Profil professionnel vérifié</span>
+                    </div>
+                </div>
+
+                <div class="google-rating-score">
+                    <strong
+                        class="google-rating-value"
+                        id="allovoisins-rating-value"
+                        data-reviews-rating
+                    >
+                        4,9
+                    </strong>
+
+                    <div class="google-rating-details">
+                        <div class="google-stars" aria-label="4,9 étoiles sur 5">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                        </div>
+
+                        <span
+                            class="google-rating-count"
+                            id="allovoisins-rating-count"
+                            data-reviews-count
+                        >
+                            21 avis AlloVoisins
+                        </span>
+                    </div>
+                </div>
+
+                <a
+                    href="https://www.allovoisins.com/p/godelivery-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="google-reviews-button google-reviews-button-outline"
+                >
+                    Voir le profil AlloVoisins
+                    <i class="ri-external-link-line"></i>
+                </a>
+            </div>
+
+            <div class="google-reviews-carousel-frame">
+                <div
+                    class="google-reviews-grid"
+                    id="allovoisins-reviews-list"
+                    data-reviews-track
+                >
+                    <article class="google-review-card allovoisins-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">CK</div>
+
+                            <div class="google-review-author">
+                                <strong>Célia K.</strong>
+                                <span>Avis AlloVoisins</span>
+                            </div>
+                        </div>
+
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+
+                        <span class="allovoisins-review-service">
+                            Déménageurs et aide au déménagement
                         </span>
 
-                        <div>
-                            <strong>
-                                GO Delivery sur Google
-                            </strong>
+                        <p class="google-review-text">
+                            Tout était parfait ponctuel très pro je recommande
+                            pour vos déménagements ! 👌🏼
+                        </p>
 
-                            <span>
-                                Avis clients vérifiés sur notre fiche Google
-                            </span>
+                        <div class="google-review-footer">
+                            <span>01 nov. 2026</span>
+
+                            <a
+                                href="https://www.allovoisins.com/p/godelivery-1"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Voir le profil
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="google-review-card allovoisins-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">HG</div>
+
+                            <div class="google-review-author">
+                                <strong>Hakim G.</strong>
+                                <span>Avis AlloVoisins</span>
+                            </div>
                         </div>
 
-                    </div>
-
-
-                    <div class="google-rating-score">
-
-                        <strong class="google-rating-value" id="google-rating-value">
-                            4,9
-                        </strong>
-
-                        <div class="google-rating-details">
-
-                            <div class="google-stars" id="google-rating-stars" aria-label="Note Google">
-                                <span>★</span>
-                                <span>★</span>
-                                <span>★</span>
-                                <span>★</span>
-                                <span>★</span>
-                            </div>
-
-                            <span class="google-rating-count" id="google-rating-count">
-                                63 avis Google
-                            </span>
-
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
                         </div>
 
-                    </div>
+                        <span class="allovoisins-review-service">
+                            Déménageurs et aide au déménagement
+                        </span>
 
+                        <p class="google-review-text">
+                            Service irréprochable du début à la fin !
+                            Transporteur très professionnel, ponctuel,
+                            sérieux et à l’écoute.
+                        </p>
 
-                    <a class="google-reviews-button google-reviews-button-outline"
-                        href="https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
-                        target="_blank" rel="noopener noreferrer">
-                        Voir la fiche Google
+                        <div class="google-review-footer">
+                            <span>29 oct. 2026</span>
 
-                        <i class="ri-external-link-line"></i>
-                    </a>
+                            <a
+                                href="https://www.allovoisins.com/p/godelivery-1"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Voir le profil
+                            </a>
+                        </div>
+                    </article>
 
+                    <article class="google-review-card allovoisins-review-card">
+                        <div class="google-review-top">
+                            <div class="google-review-avatar">SM</div>
+
+                            <div class="google-review-author">
+                                <strong>Seb M.</strong>
+                                <span>Avis AlloVoisins</span>
+                            </div>
+                        </div>
+
+                        <div class="google-review-stars" aria-label="5 étoiles sur 5">
+                            ★★★★★
+                        </div>
+
+                        <span class="allovoisins-review-service">
+                            Déménageurs et aide au déménagement
+                        </span>
+
+                        <p class="google-review-text">
+                            Un grand merci encore à toute l’équipe pour
+                            leur réactivité et leur professionnalisme !!
+                        </p>
+
+                        <div class="google-review-footer">
+                            <span>05 sept. 2026</span>
+
+                            <a
+                                href="https://www.allovoisins.com/p/godelivery-1"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Voir le profil
+                            </a>
+                        </div>
+                    </article>
                 </div>
-
-
-                <!-- =================================================
-             REVIEWS CAROUSEL
-             ================================================= -->
-
-                <div class="google-reviews-carousel-frame">
-
-                    <div class="google-reviews-grid" id="google-reviews-list">
-
-                        <!-- REVIEW 1 -->
-                        <article class="google-review-card">
-                            <div class="google-review-top">
-
-                                <div class="google-review-avatar">
-                                    HW
-                                </div>
-
-                                <div class="google-review-author">
-                                    <strong>
-                                        Henry W
-                                    </strong>
-
-                                    <span>
-                                        Avis Google
-                                    </span>
-                                </div>
-
-                                <span class="google-review-source" aria-label="Google">
-                                    G
-                                </span>
-
-                            </div>
-
-                            <div class="google-review-stars" aria-label="5 étoiles sur 5">
-                                ★★★★★
-                            </div>
-
-                            <p class="google-review-text">
-                                Fantastic service. Last minute long distance booking.
-                                Great service and even helped with bulky items through
-                                windows as wouldn’t fit up stairs! Definitely recommend
-                            </p>
-
-                            <div class="google-review-footer">
-
-                                <span>
-                                    octobre 2026
-                                </span>
-
-                                <a href="https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-                                    Voir l'avis
-                                </a>
-
-                            </div>
-                        </article>
-
-
-                        <!-- REVIEW 2 -->
-                        <article class="google-review-card">
-                            <div class="google-review-top">
-
-                                <div class="google-review-avatar">
-                                    CP
-                                </div>
-
-                                <div class="google-review-author">
-                                    <strong>
-                                        Carla Perez
-                                    </strong>
-
-                                    <span>
-                                        Avis Google
-                                    </span>
-                                </div>
-
-                                <span class="google-review-source" aria-label="Google">
-                                    G
-                                </span>
-
-                            </div>
-
-                            <div class="google-review-stars" aria-label="5 étoiles sur 5">
-                                ★★★★★
-                            </div>
-
-                            <p class="google-review-text">
-                                Équipe au top ! Hyper professionnels, efficaces et rapides.
-                                Le déménagement s’est déroulé parfaitement du début à la fin.
-                                Un grand soulagement grâce à eux.
-                                Je recommande à 100 % les yeux fermés ! 👌
-                            </p>
-
-                            <div class="google-review-footer">
-
-                                <span>
-                                    octobre 2026
-                                </span>
-
-                                <a href="https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-                                    Voir l'avis
-                                </a>
-
-                            </div>
-                        </article>
-
-
-                        <!-- REVIEW 3 -->
-                        <article class="google-review-card">
-                            <div class="google-review-top">
-
-                                <div class="google-review-avatar">
-                                    PR
-                                </div>
-
-                                <div class="google-review-author">
-                                    <strong>
-                                        Pam ROUBAUD
-                                    </strong>
-
-                                    <span>
-                                        Avis Google
-                                    </span>
-                                </div>
-
-                                <span class="google-review-source" aria-label="Google">
-                                    G
-                                </span>
-
-                            </div>
-
-                            <div class="google-review-stars" aria-label="5 étoiles sur 5">
-                                ★★★★★
-                            </div>
-
-                            <p class="google-review-text">
-                                Merci à votre équipe très gentille et efficace.
-                                Notre déménagement s’est fait rapidement,
-                                nous vous en remercions encore.
-                            </p>
-
-                            <div class="google-review-footer">
-
-                                <span>
-                                    octobre 2026
-                                </span>
-
-                                <a href="https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
-                                    target="_blank"
-                                    rel="noopener noreferrer">
-                                    Voir l'avis
-                                </a>
-
-                            </div>
-                        </article>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Mobile pagination dots -->
-
-                <div class="google-reviews-mobile-hint" aria-hidden="true"></div>
-
-
-                <!-- =================================================
-             CAROUSEL NAVIGATION
-             ================================================= -->
-
-                <div class="google-reviews-actions">
-
-                    <button type="button" class="google-reviews-arrow google-reviews-prev" aria-label="Avis précédent">
-                        <i class="ri-arrow-left-line"></i>
-                    </button>
-
-
-                    <a class="google-reviews-button google-reviews-button-primary"
-                        href="https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
-                        target="_blank" rel="noopener noreferrer">
-                        Voir tous les avis Google
-                    </a>
-
-
-                    <button type="button" class="google-reviews-arrow google-reviews-next" aria-label="Avis suivant">
-                        <i class="ri-arrow-right-line"></i>
-                    </button>
-
-                </div>
-
             </div>
-        </section>
+
+            <div class="google-reviews-mobile-hint" data-reviews-dots aria-hidden="true"></div>
+
+            <div class="google-reviews-actions">
+                <button
+                    class="google-reviews-arrow"
+                    type="button"
+                    aria-label="Avis AlloVoisins précédent"
+                    data-reviews-prev
+                >
+                    <i class="ri-arrow-left-line"></i>
+                </button>
+
+                <a
+                    href="https://www.allovoisins.com/p/godelivery-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="google-reviews-button google-reviews-button-primary"
+                >
+                    Voir tous les avis AlloVoisins
+                </a>
+
+                <button
+                    class="google-reviews-arrow"
+                    type="button"
+                    aria-label="Avis AlloVoisins suivant"
+                    data-reviews-next
+                >
+                    <i class="ri-arrow-right-line"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
 
 
         <!-- counter area starts -->
@@ -1246,9 +1416,9 @@
         "https://www.google.com/maps/place/GO+Delivery/@43.3907864,5.1883677,9z/data=!4m12!1m5!8m4!1e1!2s102108127787169668176!3m1!1e1!3m5!1s0x8ae14e9389c370fd:0xac53b50586fde04c!8m2!3d43.3916824!4d5.8477842!16s%2Fg%2F11xml2ycvb"
     ]
 }
-</script>
-    <script src="assets/js/reviews-google.js"></script>\n
-    <script src="assets/js/google-reviews-carousel.js"></script>
+</script>\n
+
+    <script src="assets/js/reviews.js"></script>
 </body>
 
 </html>

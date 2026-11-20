@@ -1134,3 +1134,210 @@
     }
 
 }
+
+/* =========================================================
+ALLOVOISINS MODIFIER
+========================================================= */
+.allovoisins-reviews-section {
+  background: linear-gradient(180deg, #f7f8fa 0%, #ffffff 100%);
+}
+.allovoisins-reviews-section .google-reviews-eyebrow { color: #d94872; }
+.allovoisins-reviews-section .google-g { color: #159b79; }
+.allovoisins-review-avatar {
+  background: rgba(21, 155, 121, 0.10);
+  color: #159b79;
+}
+.allovoisins-review-service {
+  display: inline-block;
+  margin-top: 12px;
+  color: #6b7580;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.allovoisins-review-compliments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: -8px 0 18px;
+}
+.allovoisins-review-compliments span {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f7edf2;
+  color: #c13c65;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.allovoisins-reviews-section .google-review-footer a { color: #159b79; }
+.allovoisins-reviews-section .google-reviews-button-primary {
+  border-color: #159b79;
+  background: #159b79;
+}
+.allovoisins-reviews-section .google-reviews-button-primary:hover {
+  border-color: #ff6600;
+  background: #ff6600;
+}
+.allovoisins-reviews-section .google-reviews-arrow:hover {
+  border-color: #159b79;
+  background: #159b79;
+}
+@media (hover: hover) and (pointer: fine) {
+  .allovoisins-reviews-section .google-review-card:hover {
+    border-color: rgba(21, 155, 121, 0.24);
+  }
+}
+@media (max-width: 767.98px) {
+  .allovoisins-reviews-section .google-reviews-mobile-hint span.is-active {
+    background: #159b79;
+  }
+}
+
+
+/* =========================================================
+PHASE19_REVIEWS_TABS_V3
+Single reviews section with accessible tabs
+========================================================= */
+
+.reviews-shell {
+        
+        
+    }
+
+.reviews-shell-heading {
+    margin-bottom: 28px;
+}
+
+.reviews-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 auto 32px;
+}
+
+.reviews-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 10px 20px;
+    border: 1px solid #dce2e7;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #53606a;
+    font-family: "Rajdhani", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(15, 27, 36, 0.05);
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.reviews-tab strong {
+    color: #89939b;
+    font-size: 14px;
+}
+
+.reviews-tab:hover {
+    transform: translateY(-1px);
+    border-color: rgba(0, 123, 255, 0.35);
+}
+
+.reviews-tab.is-active {
+    border-color: #007bff;
+    background: #007bff;
+    color: #ffffff;
+    box-shadow: 0 9px 24px rgba(0, 123, 255, 0.20);
+}
+
+.reviews-tab.is-active strong {
+    color: #ffffff;
+}
+
+.reviews-tab:focus-visible {
+    outline: 3px solid rgba(0, 123, 255, 0.22);
+    outline-offset: 3px;
+}
+
+.reviews-provider-panel.google-reviews-section {
+    padding: 0;
+    background: transparent;
+}
+
+.reviews-provider-panel[hidden] {
+    display: none !important;
+}
+
+/* Keep GO Delivery brand consistency */
+.reviews-shell
+.allovoisins-reviews-section
+.google-reviews-button-primary {
+    border-color: #007bff;
+    background: #007bff;
+    color: #ffffff;
+}
+
+.reviews-shell
+.allovoisins-reviews-section
+.google-reviews-button-primary:hover {
+    border-color: #ff6600;
+    background: #ff6600;
+    color: #ffffff;
+}
+
+.reviews-shell
+.allovoisins-reviews-section
+.google-reviews-arrow:hover {
+    border-color: #007bff;
+    background: #007bff;
+    color: #ffffff;
+}
+
+.reviews-shell
+.allovoisins-reviews-section
+.google-review-footer a {
+    color: #007bff;
+}
+
+.reviews-shell
+.allovoisins-reviews-section
+.google-review-avatar {
+    background: rgba(0, 123, 255, 0.10);
+    color: #007bff;
+}
+
+@media (max-width: 767.98px) {
+    .reviews-shell {
+        padding: 56px 0;
+    }
+
+    .reviews-shell-heading {
+        margin-bottom: 24px;
+    }
+
+    .reviews-tabs {
+        gap: 8px;
+        margin-bottom: 26px;
+        padding: 0 8px;
+    }
+
+    .reviews-tab {
+        flex: 1 1 0;
+        justify-content: center;
+        min-width: 0;
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+
+    .reviews-tab strong {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+}
