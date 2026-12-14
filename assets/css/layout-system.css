@@ -608,7 +608,7 @@ MOBILE
 @media (max-width: 767.98px) {
 
     :root {
-        --gd-home-section-y: 56px;
+        --gd-home-section-y: 40px;
     }
 
     .about-area-2,
@@ -627,3 +627,56 @@ MOBILE
 }
 
 /* PHASE19_GLOBAL_SECTION_RHYTHM_END */
+
+
+/* =========================================================
+PHASE20_MOBILE_SECTION_RHYTHM
+Compact and consistent homepage rhythm on mobile
+========================================================= */
+
+@media (max-width: 767.98px) {
+
+    /*
+     * One spacing rule for all major homepage sections.
+     */
+    .about-area-2,
+    .service-area-2,
+    .faq-area-2,
+    .reviews-shell,
+    .counter-area-2 {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+
+        padding-top:
+            var(--gd-home-section-y)
+            !important;
+
+        padding-bottom:
+            var(--gd-home-section-y)
+            !important;
+    }
+
+    /*
+     * Remove historical template spacing
+     * inside the About section.
+     */
+    .about-area-2 .about-content,
+    .about-area-2 .section-top,
+    .about-area-2 .row {
+        margin-top: 0 !important;
+    }
+
+    .about-area-2 .about-content,
+    .about-area-2 .section-top {
+        padding-top: 0 !important;
+    }
+
+    /*
+     * FAQ already has its spacing managed
+     * by the global section rhythm.
+     */
+    .faq-area-2 .faq-content {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+}
