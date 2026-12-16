@@ -235,6 +235,49 @@
 
     });
 
+    $(document).ready(function () {
+
+        /* === GO DELIVERY REVEAL ANIMATIONS START === */
+
+        const revealElements = document.querySelectorAll('.reveal');
+
+        if (revealElements.length) {
+            const prefersReducedMotion = window.matchMedia(
+                '(prefers-reduced-motion: reduce)'
+            ).matches;
+
+            if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+                revealElements.forEach((element) => {
+                    element.classList.add('reveal-pending');
+                });
+
+                const revealObserver = new IntersectionObserver(
+                    (entries, observer) => {
+                        entries.forEach((entry) => {
+                            if (!entry.isIntersecting) {
+                                return;
+                            }
+
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        });
+                    },
+                    {
+                        threshold: 0.14,
+                        rootMargin: '0px 0px -40px 0px'
+                    }
+                );
+
+                revealElements.forEach((element) => {
+                    revealObserver.observe(element);
+                });
+            }
+        }
+
+        /* === GO DELIVERY REVEAL ANIMATIONS END === */
+
+    });
+
     $(window).on('scroll', function () {
 
         // navbar fixed
@@ -258,7 +301,9 @@
     $(window).on('load', function () {
 
         // wow js
-        new WOW().init();
+        if (typeof WOW !== 'undefined') {
+            new WOW().init();
+        }
 
         // preloader
         var preLoder = $("#preloader");

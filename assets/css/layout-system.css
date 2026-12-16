@@ -680,3 +680,45 @@ Compact and consistent homepage rhythm on mobile
         padding-bottom: 0 !important;
     }
 }
+
+/* =========================================================
+PHASE21_REVEAL_ANIMATIONS
+Lightweight progressive-enhancement scroll animations
+========================================================= */
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+.reveal.reveal-pending {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+        opacity 420ms ease,
+        transform 420ms ease;
+    will-change: opacity, transform;
+}
+
+.reveal.reveal-pending.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 767.98px) {
+    .reveal.reveal-pending {
+        transform: translateY(12px);
+        transition-duration: 320ms;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal.reveal-pending {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+/* PHASE21_REVEAL_ANIMATIONS_END */
