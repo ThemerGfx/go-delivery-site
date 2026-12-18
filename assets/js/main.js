@@ -300,11 +300,6 @@
 
     $(window).on('load', function () {
 
-        // wow js
-        if (typeof WOW !== 'undefined') {
-            new WOW().init();
-        }
-
         // preloader
         var preLoder = $("#preloader");
         preLoder.fadeOut(0);
