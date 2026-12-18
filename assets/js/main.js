@@ -299,12 +299,7 @@
     });
 
     $(window).on('load', function () {
-
-        // preloader
-        var preLoder = $("#preloader");
-        preLoder.fadeOut(0);
-
-        // back to top animate
+// back to top animate
         $(".back-to-top").on('click', function () {
             $("html").animate({
                 "scrollTop": "0"

@@ -47,16 +47,20 @@
     <link rel="stylesheet" href="assets/css/layout-system.css">
 
     <!-- preload the hero background image (LCP element) -->
-    <link rel="preload" as="image" href="assets/images/bg-hero-2-neww.jpg" fetchpriority="high">
+    <link rel="preload" as="image"
+        href="assets/images/bg-hero-2-mobile.webp"
+        type="image/webp"
+        media="(max-width: 767.98px)"
+        fetchpriority="high">
+    <link rel="preload" as="image"
+        href="assets/images/bg-hero-2-desktop.webp"
+        type="image/webp"
+        media="(min-width: 768px)"
+        fetchpriority="high">
 </head>
 
 <body>
-    <!-- preloader -->
-    <div id="preloader">
-        <div id="loader"></div>
-    </div>
-
-    <!-- back to top -->
+<!-- back to top -->
     <div class="back-to-top">
         <span><i class="ri-arrow-up-s-line"></i></span>
     </div>
@@ -107,7 +111,7 @@
                 <div class="row align-items-center">
                     <div class="col-lg-2 col-6">
                         <div class="logo-area">
-                            <a href="/" class="logo-badge"><img src="assets/images/logo-go-delivery.png" alt="logo"></a>
+                            <a href="/" class="logo-badge"><img src="assets/images/logo-go-delivery-optimized.png" alt="logo"></a>
                         </div>
                     </div>
 
@@ -137,8 +141,7 @@
 
     <main class="main">
         <!-- hero area starts -->
-        <section class="hero-area-2 full-width-hero" data-background="assets/images/bg-hero-2-neww.jpg"
-            style="background-image: url('assets/images/bg-hero-2-neww.jpg');">
+        <section class="hero-area-2 full-width-hero">
             <div class="container">
                 <div class="row">
                     <div class="col-xl-8 offset-xl-2 col-lg-10 offset-lg-1">
@@ -497,8 +500,8 @@
         </section>
 
         <!-- faq area starts -->
-        <section class="faq-area-2" data-background="assets/images/bg-hero-2-new.png"
-            style="background-image: url('assets/images/bg-hero-2-new.png');">
+        <section class="faq-area-2"
+            style="background-image: url('assets/images/faq-background.webp');">
             <div class="container">
                 <div class="row">
                     <!-- Partie FAQ -->
@@ -652,7 +655,7 @@
                 <div class="google-rating-brand">
                     <span class="google-g google-g-logo">
                         <img
-                            src="assets/images/logo-go-delivery.png"
+                            src="assets/images/logo-go-delivery-optimized.png"
                             alt=""
                             width="40"
                             height="40"
@@ -838,7 +841,7 @@
                 <div class="google-rating-brand">
                     <span class="google-g google-g-logo">
                         <img
-                            src="assets/images/logo-go-delivery.png"
+                            src="assets/images/logo-go-delivery-optimized.png"
                             alt=""
                             width="40"
                             height="40"
@@ -1128,7 +1131,7 @@
                                 <div class="col-sm-6">
                                     <div class="footer-widget">
                                         <div class="logo-circle-bg">
-                                            <a href="/"><img src="assets/images/logo-go-delivery.png" alt="logo"></a>
+                                            <a href="/"><img src="assets/images/logo-go-delivery-optimized.png" alt="logo"></a>
                                         </div>
                                     </div>
                                 </div>
